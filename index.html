@@ -3,31 +3,172 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>New-JavaScript-API</title>
+    <meta name="viewport" content="width=1, initial-scale=1.0">
+    <title>Form For Details</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <section class="browse-images">
-        <div class="container">
-            <div>
-                Select Author
-                <select name="" id="authorSelector">
+    <div class="container">
+        <h2>Level Up Your Brand</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga quis iusto voluptatibus veritatis vitae sunt?
+        </p>
+        <form action="" class="form">
+            <div class="child01">
+                <label for="name">Name</label>
+                <input type="text" placeholder="Enter Your Name">
+            </div>
+            <div class="child01">
+                <label for="name">Email</label>
+                <input type="email" placeholder="Enter Your Email">
+            </div>
+            <div class="child01">
+                <label for="country">Country</label>
+                <select name="country" id="">
+                    <option value="BD">Bangladesh</option>
+                    <option value="PAK">Pakisthan</option>
+                    <option value="IND">India</option>
                 </select>
             </div>
-            <div id="imageGrid">
+            <div class="child01">
+                <label for="number">Phone</label>
+                <input type="" placeholder="+0123456789">
             </div>
-        </div>
-    </section>
+            <div class="child01">
+                <label for="Date">Date of Birth</label>
+                <input type="date" placeholder="Date of Birth">
+            </div>
+            <div class="child01">
+                <label for="time">Time</label>
+                <input type="time" placeholder=" Timer ">
+            </div>
+            <div class="child01">
+                <label for="colors" id="color">Color</label>
+                <input type="color" name="color" placeholder="Choose Your Color">
+            </div>
+            <div class="Gender-01">
+                <h2>Gender</h2>
+                <div class="image-item">
+                    <img src="/Shahin/img/download.png" alt="" width="100px" height="100px">
+                    <img src="/Shahin/img/woman-female-icon.svg" alt="" width="100px" height="100px">
+                </div>
+                <div class="text-item">
+                    <div class="icon01"><input type="radio" id="gen1" name="gender">
+                        <label for="gen1">Male</label>
+                    </div>
+                    <div class="icon01">
+                        <input type="radio" id="gen2" name="gender">
+                        <label for="gen2">Famale</label>
+                    </div>
+                </div>
+                <div class="child02">
+                    <label for="text">How can we help ?</label>
+                    <textarea name="massage" id="" cols="30" rows="10" placeholder="Your massage"></textarea>
+                </div>
+                <div class="child01">
+                    <input type="button" value="Send massage">
+                </div>
+        </form>
 
-    <script src="/script.js"></script>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <h4 id=>The Shahin Bhai</h4>
+    <p id="lorem">Lorem ipsum dolor sit amet.</p>
+    <p id="lorem2">Lorem ipsum dolor sit amet.</p>
+
+    <p id="lorem3">Lorem, ipsum dolor.</p>
+
+    <p id="lorem4" style="display: none"> Lorem ipsum dolor sit amet.</p>
+
+
+    <button type="button" onclick="document.getElementById('lorem').innerHTML= 'Hello world'  ">Click now</button>
+
+
+    <button type="button" onclick="document.getElementById('lorem2').style.fontSize='35px'">Click here</button>
+
+    <button type="button" onclick="document.getElementById('lorem3').style.display= 'none' ">Click now</button>
+
+
+    <button type="button" onclick="document.getElementById('lorem4').style.display='block'  ">Click now</button>
+
+
+    <div class="genZ">
+        <h2>Gender</h2>
+    </div>
+
+
+    <div class="gender100">
+
+
+
+
+        <div class="male_div">
+            <img src="Shahin/img/download.png" alt="">
+            <br>
+            <input type="radio" id="gen10" name="gender">
+            <label for="gen10">Male</label>
+        </div>
+
+        <div class="female_div">
+            <img src="Shahin/img/woman-female-icon.svg" alt="">
+            <br>
+            <input type="radio" id="gen20" name="gender">
+            <label for="gen20">Female</label>
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+    <!--          Menuber                    -->
+
+
+    <nav>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Sport</a></li>
+            <li><a href="#">Gender</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">contact</a></li>
+
+
+
+        </ul>
+
+
+    </nav>
+
+
+
+
+
+
+
+
+
 </body>
 
 </html>
